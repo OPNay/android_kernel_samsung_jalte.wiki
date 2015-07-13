@@ -1,0 +1,28 @@
+- Support only lollipop firmware
+ - SHV-E300S : OF3 / Aurora
+ - SHV-E300K : OF3 / Aurora
+ - SHV-E300L : OF3
+- Toolchain gcc 5.1
+- Based on LInux Kernel 3.4.108
+- Scheduler
+ - noop
+ - deadline
+ - cfq
+ - **bfq(Default)**
+- Governor
+ - userspace
+ - **ondemand(Default)**
+ - performance
+- Extend CPU clock table
+ - CA7 : 100Mhz ~ 600Mhz (Real clock is 200Mhz ~ 1200Mhz)
+ - CA15 : 700Mhz ~ 1600Mhz
+- Ramdisk compression is LZ4
+- Kernel compression is XZ
+- Enable Kernel Samepage Merging(KSM)
+- TCP congestion control
+ - **westwood(Default)**
+ - reno
+ - bic
+ - cubic
+ - htcp
+- Optimize NEON crypto
